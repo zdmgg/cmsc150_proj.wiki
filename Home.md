@@ -43,9 +43,11 @@ After running `streamlit run Start.py` or accessing the website, the tools shoul
 ### Diet solver
 - Select foods using the multichooser, or select one using the presets located below.
 - Click Solve! The app will let you know whether or not it is able to meet the required nutrients.
+
 ![could_not_solve](https://github.com/zdmgg/cmsc150_proj/assets/66626397/e149b2ee-f378-4b32-9b0a-869bec699eef)
 
 - If the app successfully creates a menu, it will show it in a table, containing the suggested amount of servings and their cost.
+
 ![image](https://github.com/zdmgg/cmsc150_proj/assets/66626397/8526a791-2644-4392-8e12-e983aef88c5e)
 
 - Advanced: Guts! shows the iterations, augcoeffmatrix, and basic solutions using the augcoeffmatrix. The raw data for the constraints and the food table can be viewed in "View raw data."
