@@ -52,9 +52,24 @@ After running `streamlit run Start.py` or accessing the website, the tools shoul
 
 - Advanced: Guts! shows the iterations, augcoeffmatrix, and basic solutions using the augcoeffmatrix. The raw data for the constraints and the food table can be viewed in "View raw data."
 
-### Quadratic spline nterpolation
+### Quadratic spline interpolation
+- Input your data in the first text area in x,y format. The first value will be used as the x-coordinate of the point, while the second will be used as the y-coordinate.
+- Next, input the value to be interpolated. This value must be within the range of your data. The app will let you know if it isn't.
+
+![qsi_outofrange](https://github.com/zdmgg/cmsc150_proj/assets/66626397/bc026afd-27a9-42ca-9429-f916c41c9ab1)
+
+- If all inputs are valid, the app will output the functions used for each interval, the interpolated value, and a graph of the splines.
+
+![qsi_valid](https://github.com/zdmgg/cmsc150_proj/assets/66626397/4489f5ba-c689-4f45-8557-e67c30bb35f2)
+
 
 ### Regression
+- Input your data in the first text area in x,y format. The first value will be used as the x-coordinate of the point, while the second will be used as the y-coordinate.
+- Next, input the value to be predicted and the order of the regression function. The order must be positive and less than the number of unique x-coordinates in your data. The app will let you know if it isn't.
+- If all inputs are valid, the app will output the predicted value, the graph of the points with the trendline, and the regression function used.
+
+![regression](https://github.com/zdmgg/cmsc150_proj/assets/66626397/84dbd023-b345-46e8-9e0c-bd1166bc90cf)
+
 
 Also, ฅ^._.^ฅ
 
