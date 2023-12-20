@@ -42,7 +42,7 @@ After running `streamlit run Start.py` or accessing the website, the tools shoul
 
 ### Diet solver
 - Select foods using the multichooser, or select one using the presets located below.
-- Click Solve! The app will let you know whether or not it is able to meet the required nutrients.
+- Click Solve! The app will let you know whether or not it is able to meet the required amount of nutrients.
 
 ![could_not_solve](https://github.com/zdmgg/cmsc150_proj/assets/66626397/e149b2ee-f378-4b32-9b0a-869bec699eef)
 
